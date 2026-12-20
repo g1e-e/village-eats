@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.g1ee.villageeats.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"VillagerModelMixin",
+		"VillagerRenderStateMixin",
+		"VillagerRendererMixin"
+	],
+	"injectors": { "defaultRequire": 1 }
+}

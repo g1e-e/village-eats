@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "village_eats",
+	"version": "${version}",
+	"name": "Village Eats",
+	"description": "Run a restaurant: villagers walk to your placed dishes, eat them, pay in emeralds and give you a temporary trade discount.",
+	"authors": ["g1ee"],
+	"contact": { "sources": "https://github.com/g1e-e/village-eats" },
+	"license": "All Rights Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.g1ee.villageeats.VillageEats"],
+		"client": ["com.g1ee.villageeats.client.VillageEatsClient"]
+	},
+	"mixins": ["village_eats.mixins.json", { "config": "village_eats.client.mixins.json", "environment": "client" }],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"mca": "*",
+		"kaleidoscope_cookery": "*"
+	}
+}

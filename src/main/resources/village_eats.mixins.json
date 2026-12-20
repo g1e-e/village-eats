@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "com.g1ee.villageeats.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BlockItemMixin",
+		"ItemFrameMixin",
+		"VillagerMixin"
+	],
+	"injectors": { "defaultRequire": 1 }
+}
